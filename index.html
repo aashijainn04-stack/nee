@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8ef">
+  <meta name="description" content="A little anniversary celebration for Neeti and Viral, filled with photos, memories, and games.">
+  <title>Neeti &amp; Viral — Love League</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <div class="grain" aria-hidden="true"></div>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="brand" href="#top" aria-label="Neeti and Viral Love League home">N <span>♡</span> V</a>
+    <div class="nav-links">
+      <a href="#story">Their story</a>
+      <a href="#memories">Photos</a>
+      <a href="#games">Love League</a>
+      <a href="#letter">Anniversary note</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <span class="floating f1" aria-hidden="true">♡</span>
+    <span class="floating f2" aria-hidden="true">✧</span>
+    <span class="floating f3" aria-hidden="true">♥</span>
+    <div class="hero-inner wrap">
+      <div class="eyebrow">a little celebration of</div>
+      <h1>Neeti <em>&amp;</em><br>Viral</h1>
+      <p class="hero-sub">one favourite team, a million little moments</p>
+      <img class="hero-photo" src="assets/laughs-together.jpeg" alt="Neeti and Viral laughing together">
+      <a class="pill" href="#story">Open your little love story <span aria-hidden="true">♡</span></a>
+      <div class="scrollhint">SCROLL WITH A SMILE ↓</div>
+    </div>
+  </header>
+
+  <main>
+    <section id="story" class="story-section">
+      <div class="wrap">
+        <div class="intro center">
+          <div class="eyebrow">a story with a little ISB magic</div>
+          <h2>Some places become<br><em>part of your story.</em></h2>
+          <p>Neeti and Viral met at ISB. Neeti initiated the first date, and Viral liked Neeti first. Somewhere along the way, they became each other's favourite person, favourite travel buddy, and favourite team. ♡</p>
+          <div class="divider" aria-hidden="true">✿</div>
+          <p class="script">Psst… the Love League is open below.</p>
+        </div>
+
+        <div id="memories" class="memory-grid" aria-label="Neeti and Viral photo memories">
+          <figure class="memory" style="--rot:-2deg">
+            <img src="assets/isb-memory.jpeg" alt="A sweet early photo of Neeti and Viral together" loading="lazy">
+            <figcaption>the ISB meet-cute ♡</figcaption>
+          </figure>
+          <figure class="memory" style="--rot:2deg">
+            <img src="assets/wedding-petals.jpeg" alt="Neeti and Viral celebrating beneath a shower of wedding petals" loading="lazy">
+            <figcaption>petals, promises &amp; happy tears</figcaption>
+          </figure>
+          <figure class="memory" style="--rot:1.5deg">
+            <img src="assets/travel-adventure.jpeg" alt="Neeti and Viral on a travel adventure together" loading="lazy">
+            <figcaption>collecting places and inside jokes</figcaption>
+          </figure>
+          <figure class="memory" style="--rot:-1.5deg">
+            <img src="assets/wedding-portrait.jpeg" alt="Neeti and Viral in their wedding outfits" loading="lazy">
+            <figcaption>the prettiest kind of promise</figcaption>
+          </figure>
+          <figure class="memory" style="--rot:-1deg">
+            <img src="assets/team-us.jpeg" alt="Neeti and Viral smiling together" loading="lazy">
+            <figcaption>team us, always</figcaption>
+          </figure>
+          <figure class="memory" style="--rot:1.8deg">
+            <img src="assets/laughs-together.jpeg" alt="Neeti and Viral sharing a big laugh" loading="lazy">
+            <figcaption>the laugh that says it all</figcaption>
+          </figure>
+        </div>
+
+        <aside class="note">
+          <div class="script">A tiny reminder</div>
+          <p>Love is the grand entrances and picture-perfect moments, of course. It is also the giggles, the adventures, the ordinary days, and holding on to each other when life gets a little messy.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="games" class="game-section">
+      <div class="wrap">
+        <div class="center section-heading">
+          <div class="eyebrow">the Neeti &amp; Viral Love League</div>
+          <h2>Play for the bragging rights.</h2>
+          <p>Take turns, collect points, and settle the very important question: who's today's champion? ♡</p>
+        </div>
+
+        <section class="scoreboard" aria-labelledby="score-title">
+          <div class="scoreboard-heading">
+            <div>
+              <div class="eyebrow">the official scoreboard</div>
+              <h3 id="score-title">Cute competition, serious points.</h3>
+            </div>
+            <button class="text-button" id="resetScores" type="button">Reset scores</button>
+          </div>
+          <div class="score-row">
+            <div class="score-card" id="neetiScoreCard">
+              <span class="score-heart" aria-hidden="true">♡</span>
+              <span class="player-name">Neeti</span>
+              <strong class="score-number" id="neetiScore">0</strong>
+              <span class="score-label">points</span>
+            </div>
+            <div class="score-versus" aria-hidden="true">vs.</div>
+            <div class="score-card" id="viralScoreCard">
+              <span class="score-heart" aria-hidden="true">♡</span>
+              <span class="player-name">Viral</span>
+              <strong class="score-number" id="viralScore">0</strong>
+              <span class="score-label">points</span>
+            </div>
+          </div>
+          <div class="turn-bar">
+            <p>It's <strong id="currentTurn">Neeti</strong>'s turn</p>
+            <button class="pill pill-small" id="switchTurn" type="button">Pass the turn ↗</button>
+          </div>
+          <p class="score-footnote">Correct quiz answers and matched pairs earn points. Wordle gives a bonus for fewer guesses. Scores are saved in this browser.</p>
+        </section>
+
+        <div class="games-grid">
+          <article class="game-card wordle-card" aria-labelledby="wordleTitle">
+            <div class="game-card-heading">
+              <div class="eyebrow">game one · six guesses</div>
+              <span class="game-icon" aria-hidden="true">▦</span>
+            </div>
+            <h3 id="wordleTitle">Couple Wordle</h3>
+            <p>Guess the five-letter love-themed word. Green is in the right spot, gold belongs somewhere else.</p>
+            <p class="word-hint" id="wordHint">Hint: an expression caught in many favourite photos.</p>
+            <div class="wordle-board" id="wordleBoard" role="grid" aria-label="Wordle guess board"></div>
+            <div class="wordle-status" id="wordleStatus" role="status" aria-live="polite">Your first guess is ready ♡</div>
+            <div class="wordle-keyboard" id="wordleKeyboard" aria-label="On-screen keyboard"></div>
+            <button class="pill next-round" id="nextWord" type="button" hidden>Next love word →</button>
+          </article>
+
+          <article class="game-card quiz-card" aria-labelledby="quizTitle">
+            <div class="game-card-heading">
+              <div class="eyebrow">game two · three questions</div>
+              <span class="game-icon" aria-hidden="true">✿</span>
+            </div>
+            <h3 id="quizTitle">Couple trivia</h3>
+            <p class="quiz-progress" id="quizProgress">Question 1 of 3</p>
+            <div class="quiz-question" id="question">Where did Neeti and Viral meet?</div>
+            <div class="answers" id="answers"></div>
+            <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+            <button class="pill next-round" id="nextQuestion" type="button" hidden>Next question →</button>
+          </article>
+
+          <article class="game-card memory-card" aria-labelledby="memoryTitle">
+            <div class="game-card-heading">
+              <div class="eyebrow">game three · find the pairs</div>
+              <span class="game-icon" aria-hidden="true">♡</span>
+            </div>
+            <h3 id="memoryTitle">Memory match</h3>
+            <p>Find all six matching pairs. Every match earns a point for the player whose turn it is.</p>
+            <div class="memory-status" id="memoryStatus" role="status" aria-live="polite">Find the first pair ♡</div>
+            <div class="memory-board" id="memoryBoard" aria-label="Memory matching cards"></div>
+            <button class="pill next-round" id="restartMemory" type="button">Shuffle &amp; play again ↻</button>
+          </article>
+
+          <article class="game-card scratch-card" aria-labelledby="scratchTitle">
+            <div class="game-card-heading">
+              <div class="eyebrow">a little bonus surprise</div>
+              <span class="game-icon" aria-hidden="true">✧</span>
+            </div>
+            <h3 id="scratchTitle">Scratch to reveal</h3>
+            <p>Use a finger or mouse to clear the pink layer and uncover a little memory.</p>
+            <div class="scratch-wrap" id="scratchWrap">
+              <div class="scratch-answer">
+                <div><span>the place where it all began</span><strong>ISB ♡</strong><span>some places just stay special</span></div>
+              </div>
+              <canvas id="scratchCanvas" aria-label="Scratch this card to reveal the answer"></canvas>
+            </div>
+            <p class="small center">Scratch away the rosy layer ✨</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="toast-section">
+      <div class="wrap center">
+        <div class="eyebrow">cheers to the two of you</div>
+        <h2>Good stories deserve<br><em>a proper toast.</em></h2>
+        <div class="toast-card">
+          <div class="toast-icon" aria-hidden="true">🥂</div>
+          <h3>Clink, clink!</h3>
+          <p>Here's to spontaneous plans, long trips, silly jokes, finding the best food, getting lost together, and always having a reason to celebrate.</p>
+          <button class="pill" id="cheers" type="button">Tap to clink glasses ✨</button>
+          <p class="script" id="cheersText" role="status" aria-live="polite">your next adventure is calling…</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="letter" class="final-section">
+      <div class="wrap center">
+        <div class="eyebrow light-eyebrow">one very special celebration</div>
+        <h2>Happy first anniversary,<br><em>Neeti &amp; Viral.</em></h2>
+        <p>A little note from someone who loves you both a whole lot.</p>
+        <div class="letter">
+          <div class="script">Dear Neeti &amp; Viral,</div>
+          <p>Happy first anniversary, you two! ❤️</p>
+          <p>May the ordinary days feel just as lovely as the grand ones: full of laughter, favourite trips, soft landings, and the comfort of having your person close by.</p>
+          <p>Keep being each other's safe place, biggest cheerleader, favourite travel buddy, and partner in all the wonderfully ridiculous things.</p>
+          <p>Here's to the little world you keep building together, and to always finding a reason to choose joy side by side.</p>
+          <div class="letter-sign">All my love, always ♡</div>
+        </div>
+        <button class="pill celebrate-button" id="celebrate" type="button">One more time — celebrate! ♥</button>
+        <p class="script made-with-love">made with lots of love, just for you two</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">NEETI &amp; VIRAL · A LITTLE LOVE, A LOT OF HEARTS ♡</footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
